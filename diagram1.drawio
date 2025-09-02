@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 Edg/130.0.0.0" version="24.8.4">
+  <diagram name="Page-1" id="Q-7PtvoUVgJKLM_gBqyq">
+    <mxGraphModel dx="1468" dy="1271" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-1" value="Check Product" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-290" y="-370" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-2" value="Login" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-302.5" y="-407" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-3" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-240" y="-370" as="sourcePoint" />
+            <mxPoint x="-240" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-4" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-240" y="-400" as="sourcePoint" />
+            <mxPoint x="-90" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-6" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-90" y="-400" as="sourcePoint" />
+            <mxPoint x="-90" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-7" value="Prompt Order" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="-370" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-8" value="Accept Info" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-210" y="-432" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-10" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-40" y="-372" as="sourcePoint" />
+            <mxPoint x="-40" y="-402" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-11" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-40" y="-402" as="sourcePoint" />
+            <mxPoint x="110" y="-402" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-14" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="110" y="-402" as="sourcePoint" />
+            <mxPoint x="110" y="-372" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-15" value="Update Database" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="-370" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-16" value="User Info" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="5" y="-432" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-17" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="-350.5" as="sourcePoint" />
+            <mxPoint x="240" y="-350.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-19" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="WNyFy3C_iAcg-ce8NZkJ-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="-350" as="sourcePoint" />
+            <mxPoint x="240" y="-230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-20" value="Print Bill" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="-140" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-23" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="-250" as="sourcePoint" />
+            <mxPoint x="150" y="-330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-24" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="110" y="-330" as="sourcePoint" />
+            <mxPoint x="110" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-25" value="&amp;nbsp; &amp;nbsp; Customer Database" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="-250" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-26" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="75" y="-190" as="sourcePoint" />
+            <mxPoint x="75" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-27" value="&amp;nbsp; &amp;nbsp; Customer Database" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-302.5" y="-250" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-28" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-290" y="-190" as="sourcePoint" />
+            <mxPoint x="-290" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-210" y="-250" as="sourcePoint" />
+            <mxPoint x="-210" y="-330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WNyFy3C_iAcg-ce8NZkJ-30" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-260" y="-330" as="sourcePoint" />
+            <mxPoint x="-260" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
